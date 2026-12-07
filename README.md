@@ -121,6 +121,9 @@ New plugins:
 [OG Images (Shotpipe)](https://github.com/podop29/eleventy-plugin-shotpipe)
 : Open Graph images for Eleventy — with zero build-time cost.
 
+[Minuteform contact form](https://github.com/vedetile-code/minuteform-integrations/tree/main/eleventy)
+: Contact-form shortcode (v1–v3, Nunjucks or Liquid) with a honeypot field; posts to the Minuteform form backend (free plan).
+
 </td></tr></table>
 
 See also:
